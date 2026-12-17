@@ -10,8 +10,8 @@
 | 工程文件總庫 | [radiation-probe-engineering](https://github.com/Mondayhs/radiation-probe-engineering) | 私有；已建立，正式文件待補 |
 | CRP 韌體與硬體 | [compact-radiation-probe](https://github.com/Mondayhs/compact-radiation-probe) | 私有 |
 | DSRP／CRP 測試 GUI | [DSRP-CRP-GUI](https://github.com/Mondayhs/DSRP-CRP-GUI) | 私有 |
-| DSRP 歷史分析資料 | [Anasis_DSRP_Data](https://github.com/Mondayhs/Anasis_DSRP_Data) | 公開；引用前請確認版本 |
-| 既有交接程式庫 | [Handover_UADL](https://github.com/Mondayhs/Handover_UADL) | 公開；歷史資料 |
+| DSRP 歷史分析資料 | [Anasis_DSRP_Data](https://github.com/Mondayhs/Anasis_DSRP_Data) | 私有；需授權，引用前請確認版本 |
+| 既有交接程式庫 | [Handover_UADL](https://github.com/Mondayhs/Handover_UADL) | 私有；歷史資料，需授權 |
 | SmartFusion2 燒錄影片 | [教學影片](https://youtu.be/LCdHjrpG3Nc) | 外部連結 |
 | COSPAR-1 燒錄注意事項 | [教學短片](https://youtube.com/shorts/jd6NB5zPXXo) | 外部連結 |
 | 最新 CRP ICD | **待補：已核准之私有文件連結** | 私有 |
