@@ -15,6 +15,9 @@
 - [CRP 韌體與硬體專案](https://github.com/Mondayhs/compact-radiation-probe)（Private，需取得權限）
 - [DSRP／CRP 測試 GUI](https://github.com/Mondayhs/DSRP-CRP-GUI)（Private，需取得權限）
 
+- [DSRP 歷史分析資料](https://github.com/Mondayhs/Anasis_DSRP_Data)（Private，需個別授權）
+- [既有交接程式庫](https://github.com/Mondayhs/Handover_UADL)（Private，需個別授權）
+
 **提供私有 Repository 的連結，不代表對方自然擁有讀取權限。**
 
 [**Request Access｜申請工程文件權限**](request-access.md){ .md-button .md-button--primary }
