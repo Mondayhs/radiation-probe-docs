@@ -1,11 +1,11 @@
 # 輻射探測酬載交接知識庫
 
-**深空輻射探測儀（DSRP）｜小型輻射探測儀（CRP）｜COSPAR-1**
+**深空輻射探測儀（DSRP）｜小型輻射探測儀（CRP_COSPAR-1）**
 
-歡迎使用國立中央大學輻射酬載交接網站。本網站希望讓新進成員循序了解**任務背景、設計考量、工程資料位置與測試入門流程**，並保留 DSRP 實飛經驗延續至 CRP 的研發脈絡。
+歡迎使用國立中央大學高空動力實驗室輻射酬載網站。本網站希望讓新進成員循序了解**任務背景、設計考量、文獻資料位置與測試流程**，並保留 DSRP 實飛經驗延續至 CRP 的研發脈絡。
 
 !!! warning "公開入門文件，非正式飛行操作程序"
-    本網站目前為交接文件草稿。進行任何硬體操作前，應以對應的硬體版本、韌體 Commit、ICD 版本與團隊核准的測試程序為準。請勿將私有工程資料上傳至本站。
+    本網站目前作為交接文件使用。進行任何硬體操作前，應以對應的硬體版本、韌體 Commit、ICD 版本與團隊核准的測試程序為準。請勿將非公開資料上傳至本站。
 
 ## 我想先了解……
 
@@ -52,6 +52,6 @@
 
 ICD、正式測試 SOP 與內部工程資料保存在 Private Repository。新進成員可先[申請存取權限](start/request-access.md)，提供 GitHub Username 與團隊內可辨識稱呼，經管理者確認後由 GitHub 發出邀請。
 
-[**Request Access｜申請工程文件權限**](start/request-access.md){ .md-button .md-button--primary }
+[**Request Access｜申請文件權限**](start/request-access.md){ .md-button .md-button--primary }
 
 正式使用前，請先查看[版本與驗證狀態](maintenance/release-status.md)。
