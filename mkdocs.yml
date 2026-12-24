@@ -3,6 +3,7 @@ site_description: DSRP 與 CRP 新人入門、工程交接及測試指南
 site_url: https://mondayhs.github.io/radiation-probe-docs/
 repo_url: https://github.com/Mondayhs/radiation-probe-docs
 repo_name: GitHub Repository
+edit_uri: edit/main/docs/
 theme:
   name: material
   language: en
@@ -26,6 +27,7 @@ theme:
     - navigation.top
     - search.highlight
     - content.code.copy
+    - content.action.edit
 plugins:
   - search
 markdown_extensions:
